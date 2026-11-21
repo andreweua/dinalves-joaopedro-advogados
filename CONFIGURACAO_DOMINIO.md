@@ -1,53 +1,41 @@
-# Guia de Configuração de Domínio Personalizado no GitHub Pages
+# Configuração de DNS para dinalvesadvogados.com.br
 
-Este guia contém os dados técnicos exatos para você apontar o domínio próprio (ex: `dinalvesadvogados.com.br` ou `dinalvesejoaopedro.adv.br`) para o GitHub Pages com certificado SSL (HTTPS) gratuito.
-
----
-
-## 1. O Que Configurar na Zona de DNS (Onde você comprou o domínio)
-
-No painel onde você registrou o domínio (Registro.br, Hostinger, GoDaddy, Cloudflare, etc.), acesse a área de **Gerenciamento de DNS** ou **Tabela de DNS** e adicione as seguintes entradas:
-
-### A) 4 Registros do Tipo "A" (Para o domínio sem www)
-Aponte o nome `@` (ou deixe em branco / domínio raiz) para os 4 IPs oficiais do GitHub Pages:
-
-| Tipo | Nome / Host | Valor / Destino | TTL |
-| :--- | :--- | :--- | :--- |
-| **A** | `@` | `185.199.108.153` | 3600 (1 hora) |
-| **A** | `@` | `185.199.109.153` | 3600 (1 hora) |
-| **A** | `@` | `185.199.110.153` | 3600 (1 hora) |
-| **A** | `@` | `185.199.111.153` | 3600 (1 hora) |
+Este documento contém os parâmetros exatos para você apontar o domínio **dinalvesadvogados.com.br** para o seu GitHub Pages.
 
 ---
 
-### B) 1 Registro do Tipo "CNAME" (Para o domínio com www)
-Aponte o subdomínio `www` para o seu endereço do GitHub:
+## 1. Entradas de DNS a Configurar (No Registro.br ou onde comprou o domínio)
 
-| Tipo | Nome / Host | Valor / Destino | TTL |
-| :--- | :--- | :--- | :--- |
-| **CNAME** | `www` | `andreweua.github.io.` | 3600 (1 hora) |
+Acesse a administração de DNS do domínio **dinalvesadvogados.com.br** e insira as seguintes entradas:
 
-*(Nota: Alguns provedores exigem o ponto final no final de `andreweua.github.io.`, outros não. Ambos funcionam).*
+### A) 4 Registros do Tipo "A" (Para dinalvesadvogados.com.br sem www):
+Apontam o domínio raiz para os servidores oficiais do GitHub Pages:
+
+| Tipo | Nome / Host | Valor / Destino |
+| :--- | :--- | :--- |
+| **A** | `@` (ou em branco) | `185.199.108.153` |
+| **A** | `@` (ou em branco) | `185.199.109.153` |
+| **A** | `@` (ou em branco) | `185.199.110.153` |
+| **A** | `@` (ou em branco) | `185.199.111.153` |
+
+### B) 1 Registro do Tipo "CNAME" (Para www.dinalvesadvogados.com.br):
+Aponta o subdomínio `www` para o seu GitHub:
+
+| Tipo | Nome / Host | Valor / Destino |
+| :--- | :--- | :--- |
+| **CNAME** | `www` | `andreweua.github.io.` |
+
+*(No Registro.br: caso o campo não aceite o ponto no final, digite apenas `andreweua.github.io`).*
 
 ---
 
-## 2. O Que Fazer no GitHub (Após Comprar o Domínio)
+## 2. No Painel do GitHub
 
-Quando você já tiver o nome do domínio em mãos:
+O arquivo `CNAME` já foi criado no repositório com o valor `www.dinalvesadvogados.com.br`.
 
-1. Acesse o seu repositório:  
-   👉 **[https://github.com/andreweua/dinalves-joaopedro-advogados/settings/pages](https://github.com/andreweua/dinalves-joaopedro-advogados/settings/pages)**
-2. Na seção **Custom domain**:
-   - Digite o seu domínio (exemplo: `www.dinalvesadvogados.com.br` ou `dinalvesadvogados.com.br`).
-   - Clique em **Save**.
-3. O GitHub criará automaticamente o arquivo `CNAME` no repositório e iniciará a checagem de DNS.
-4. Assim que o DNS propagar, marque a caixinha **"Enforce HTTPS"** logo abaixo.  
-   *(O GitHub gera o certificado de segurança SSL com cadeado verde gratuitamente).*
-
----
-
-## 3. Ou Me Avise Aqui no Chat!
-
-Assim que você comprar o domínio, basta me enviar o nome dele aqui (exemplo: `dinalvesadvogados.com.br`):
-- Eu crio e committo o arquivo `CNAME` oficial diretamente no repositório para você.
-- E já deixo os links de redirecionamento do WhatsApp e metatags canônicas atualizados!
+Para verificar e ativar o certificado de segurança:
+1. Acesse: **[github.com/andreweua/dinalves-joaopedro-advogados/settings/pages](https://github.com/andreweua/dinalves-joaopedro-advogados/settings/pages)**
+2. Em **Custom domain**, confirme que consta: `www.dinalvesadvogados.com.br`.
+3. Assim que o DNS propagar (geralmente entre 15 min e 2 horas):
+   - O GitHub exibirá **"DNS check successful"**.
+   - Marque a caixinha **"Enforce HTTPS"** para ativar o certificado SSL automático e gratuito.
