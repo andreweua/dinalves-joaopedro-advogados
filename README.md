@@ -9,7 +9,7 @@ O projeto une a tradição de mais de 5 décadas de prática forense à precisã
 ## 🏛️ Sobre o Escritório e Titulares
 
 - **Dr. Dinalves Silva** — **OAB/MG 30.961**  
-  *Advogado Titular Fundador:* Mais de 50 anos de história ininterrupta e notório saber forense em Direito Cível e Trabalhista.
+  *Advogado Titular Fundador:* Pós-graduado em Direito Processual Civil pela PUC MINAS. Mais de 50 anos de história ininterrupta e notório saber forense em Direito Cível e Trabalhista.
 
 - **Dr. João Pedro da Silva Brisida** — **OAB/MG 238.897**  
   *Advogado Titular Associado:* Bacharel em Direito pela FATEPS, pós-graduado em Direito Trabalhista pela UNICESUMAR. Atuação estratégica e dinâmica em Direito Trabalhista, Cível, Família & Sucessões, Acidentes de Trânsito e Previdenciário (INSS).

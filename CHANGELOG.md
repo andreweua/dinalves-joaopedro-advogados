@@ -22,7 +22,7 @@ Versão definitiva da Landing Page institucional para o escritório **Dinalves S
   - **Segunda Opção de Atendimento**: Linha direta com o **Dr. João Pedro** `+55 35 9875-2270` (`https://wa.me/553598752270`), disponibilizada na barra superior, no card do titular, nas opções mobile e na seção de contato/rodapé.
 
 - **Titulares e Dados de Inscrição Oficial**:
-  - **Dr. Dinalves Silva**: OAB/MG 30.961 — mais de 5 décadas de tradição e prática nos tribunais.
+  - **Dr. Dinalves Silva**: OAB/MG 30.961 — Pós-graduado em Direito Processual Civil pela PUC MINAS, mais de 5 décadas de tradição e prática nos tribunais.
   - **Dr. João Pedro da Silva Brisida**: OAB/MG 238.897 — Bacharel em Direito pela FATEPS e pós-graduado em Direito Trabalhista pela UNICESUMAR (grafia padronizada: *Brisida*).
 
 - **Estrutura de Conteúdo e Seções**:
