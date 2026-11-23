@@ -28,7 +28,7 @@ Versão definitiva da Landing Page institucional para o escritório **Dinalves S
 - **Estrutura de Conteúdo e Seções**:
   - Top bar com horário (09:00 às 11:00 | 12:30 às 17:30) e nota 4.9 (30 avaliações no Google Maps).
   - Hero com headline institucional comemorando mais de 5 décadas de tradição jurídica combinadas à precisão contemporânea.
-  - 5 cards didáticos de especialidades: Trabalhista, Cível, Família & Sucessões, Acidentes de Trânsito e Previdenciário/INSS.
+  - 5 cards didáticos de especialidades: Trabalhista Empresarial (exclusivo para empregadores), Cível, Família & Sucessões, Acidentes de Trânsito e Previdenciário/INSS.
   - Método de atendimento em 4 etapas didáticas.
   - FAQ com acordeão em JavaScript interativo.
   - Localização no Centro nobre de Três Pontas/MG com mapa Google Maps embutido.

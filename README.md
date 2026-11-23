@@ -12,7 +12,7 @@ O projeto une a tradição de mais de 5 décadas de prática forense à precisã
   *Advogado Titular Fundador:* Pós-graduado em Direito Processual Civil pela PUC MINAS. Mais de 50 anos de história ininterrupta e notório saber forense em Direito Cível e Trabalhista.
 
 - **Dr. João Pedro da Silva Brisida** — **OAB/MG 238.897**  
-  *Advogado Titular Associado:* Bacharel em Direito pela FATEPS, pós-graduado em Direito Trabalhista pela UNICESUMAR. Atuação estratégica e dinâmica em Direito Trabalhista, Cível, Família & Sucessões, Acidentes de Trânsito e Previdenciário (INSS).
+  *Advogado Titular Associado:* Bacharel em Direito pela FATEPS, pós-graduado em Direito Trabalhista pela UNICESUMAR. Atuação estratégica e dinâmica em Direito Trabalhista Empresarial (Defesa do Empregador), Cível, Família & Sucessões, Acidentes de Trânsito e Previdenciário (INSS).
 
 ### Sede Física & Contatos Oficiais
 - **Endereço:** Rua Dr. Joaquim de Brito, 42 - Apto 201 - Centro, Três Pontas - MG, CEP: 37185-122

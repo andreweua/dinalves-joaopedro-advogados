@@ -34,7 +34,7 @@ export const changelogData: Release[] = [
         id: '1-3',
         type: 'novo',
         title: '5 Cards Didáticos de Especialidades Forenses',
-        description: 'Mapeamento visual e acessível para Direito Trabalhista, Direito Cível, Família & Sucessões, Acidentes de Trânsito e Previdenciário/INSS com fluxos de dúvidas instantâneas.',
+        description: 'Mapeamento visual e acessível para Direito Trabalhista Empresarial (Defesa do Empregador), Direito Cível, Família & Sucessões, Acidentes de Trânsito e Previdenciário/INSS com fluxos de dúvidas instantâneas.',
         previewImage: {
           src: 'https://images.unsplash.com/photo-1589829545856-d10d557cf95f?q=80&w=800&auto=format&fit=crop',
           alt: 'Seções didáticas do Direito',
