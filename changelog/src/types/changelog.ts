@@ -22,6 +22,5 @@ export interface Release {
   date: string;
   isLatest?: boolean;
   summary: string;
-  bannerImage?: string;
   items: ChangelogItem[];
 }

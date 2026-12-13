@@ -23,8 +23,12 @@ interface ChangelogTimelineProps {
 
 export const ChangelogTimeline: React.FC<ChangelogTimelineProps> = ({ releases }) => {
   const [activeFilter, setActiveFilter] = useState<'all' | TagType>('all');
-  const [expandedReleases, setExpandedReleases] = useState<Record<string, boolean>>({
-    'v1.0.0': true // v1.0.0 começa expandida por padrão
+  const [expandedReleases, setExpandedReleases] = useState<Record<string, boolean>>(() => {
+    const initial: Record<string, boolean> = {};
+    releases.forEach((r, idx) => {
+      initial[r.version] = Boolean(r.isLatest) || idx === 0;
+    });
+    return initial;
   });
 
   // Alterna expansão de uma release específica
@@ -107,7 +111,7 @@ export const ChangelogTimeline: React.FC<ChangelogTimelineProps> = ({ releases }
           </div>
 
           <a 
-            href="../index.html" 
+            href="/" 
             className="inline-flex items-center justify-center gap-1.5 text-xs font-semibold text-slate-400 hover:text-white bg-slate-900/90 hover:bg-slate-800 px-3.5 py-2 rounded-lg border border-slate-800 transition self-start sm:self-auto"
           >
             <span>Voltar ao Site</span>
@@ -125,6 +129,7 @@ export const ChangelogTimeline: React.FC<ChangelogTimelineProps> = ({ releases }
           <Button
             size="sm"
             variant={activeFilter === 'all' ? 'active' : 'default'}
+            aria-pressed={activeFilter === 'all'}
             onClick={() => setActiveFilter('all')}
           >
             <span>Tudo</span>
@@ -136,6 +141,7 @@ export const ChangelogTimeline: React.FC<ChangelogTimelineProps> = ({ releases }
           <Button
             size="sm"
             variant={activeFilter === 'novo' ? 'active' : 'default'}
+            aria-pressed={activeFilter === 'novo'}
             onClick={() => setActiveFilter('novo')}
             className={cn(activeFilter === 'novo' && 'bg-emerald-500 text-slate-950 hover:bg-emerald-400')}
           >
@@ -149,6 +155,7 @@ export const ChangelogTimeline: React.FC<ChangelogTimelineProps> = ({ releases }
           <Button
             size="sm"
             variant={activeFilter === 'melhoria' ? 'active' : 'default'}
+            aria-pressed={activeFilter === 'melhoria'}
             onClick={() => setActiveFilter('melhoria')}
             className={cn(activeFilter === 'melhoria' && 'bg-blue-500 text-slate-950 hover:bg-blue-400')}
           >
@@ -162,6 +169,7 @@ export const ChangelogTimeline: React.FC<ChangelogTimelineProps> = ({ releases }
           <Button
             size="sm"
             variant={activeFilter === 'correcao' ? 'active' : 'default'}
+            aria-pressed={activeFilter === 'correcao'}
             onClick={() => setActiveFilter('correcao')}
             className={cn(activeFilter === 'correcao' && 'bg-red-500 text-slate-950 hover:bg-red-400')}
           >
@@ -250,8 +258,10 @@ export const ChangelogTimeline: React.FC<ChangelogTimelineProps> = ({ releases }
 
                       {/* BOTÃO COLAPSO/EXPANSÃO */}
                       <button
+                        type="button"
+                        aria-expanded={isExpanded}
                         onClick={() => toggleRelease(release.version)}
-                        className="inline-flex items-center gap-1 text-slate-400 hover:text-white px-2 py-1 rounded hover:bg-slate-800/60 transition"
+                        className="inline-flex items-center gap-1 text-slate-300 hover:text-white px-2 py-1 rounded hover:bg-slate-800/60 transition"
                         title={isExpanded ? 'Recolher detalhes' : 'Expandir detalhes'}
                       >
                         <span className="text-[11px] hidden sm:inline">
@@ -277,7 +287,7 @@ export const ChangelogTimeline: React.FC<ChangelogTimelineProps> = ({ releases }
 
                 {/* CORPO DO CARD COM ACCORDION EXPANSÍVEL */}
                 {isExpanded && (
-                  <div className="p-6 sm:p-7 space-y-8 animate-in fade-in-50 duration-200">
+                  <div className="p-6 sm:p-7 space-y-8 transition-opacity duration-200">
                     
                     {/* LISTA DE ITENS DO CHANGELOG */}
                     <div className="space-y-6">

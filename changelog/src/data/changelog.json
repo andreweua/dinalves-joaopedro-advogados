@@ -1,0 +1,121 @@
+[
+  {
+    "version": "v1.1.0",
+    "title": "Auditoria Técnica, Performance, SEO & LGPD",
+    "date": "13 de Dezembro de 2026",
+    "isLatest": true,
+    "summary": "Pacote completo de hardening técnico: pipeline de build com Tailwind CSS compilado, remoção do Babel em tempo de execução, SEO estruturado (JSON-LD), acessibilidade WCAG 2.1 AA e Política de Privacidade (LGPD).",
+    "items": [
+      {
+        "id": "110-1",
+        "type": "melhoria",
+        "title": "Eliminação do Tailwind Play CDN e Babel Standalone em Produção",
+        "description": "Configuração de pipeline automatizado (GitHub Actions + Tailwind CLI) que compila e minifica o CSS estático (~10 KB) e publica exclusivamente os artefatos de produção, removendo 2.8 MB de JavaScript de transpilação no navegador.",
+        "metrics": [
+          { "label": "Redução de JS no Changelog", "value": "-98%" },
+          { "label": "CSS em Produção", "value": "Compilado & Minificado" }
+        ]
+      },
+      {
+        "id": "110-2",
+        "type": "novo",
+        "title": "Política de Privacidade (LGPD) & Segurança de Links",
+        "description": "Criação da página dedicada de Política de Privacidade (Lei nº 13.709/2018) vinculada ao formulário e ao rodapé, reforço de rel=\"noopener noreferrer\" e sanitização (.trim) no redirecionamento ao WhatsApp."
+      },
+      {
+        "id": "110-3",
+        "type": "novo",
+        "title": "SEO Local Completo: JSON-LD LegalService, Favicon, OG Image e Sitemap",
+        "description": "Adição de dados estruturados Schema.org (LegalService), favicon SVG vetorial, imagem de pré-visualização Open Graph para compartilhamento no WhatsApp/Instagram, robots.txt e sitemap.xml."
+      },
+      {
+        "id": "110-4",
+        "type": "melhoria",
+        "title": "Acessibilidade WCAG 2.1 AA & Semântica HTML5",
+        "description": "Inclusão de landmark <main>, link de salto para conteúdo, correção da hierarquia de títulos, associação de <label for> em todos os campos e atributos ARIA (aria-expanded/aria-controls) no menu mobile e FAQ."
+      },
+      {
+        "id": "110-5",
+        "type": "correcao",
+        "title": "Alinhamento Trabalhista Empresarial & Formação PUC Minas",
+        "description": "Padronização da atuação em Direito Trabalhista Empresarial (exclusivo para empregadores) nos cards de especialidades e dos advogados titulares, além da inclusão da pós-graduação em Direito Processual Civil pela PUC Minas do Dr. Dinalves Silva."
+      }
+    ]
+  },
+  {
+    "version": "v1.0.0",
+    "title": "Lançamento Oficial (Initial Release)",
+    "date": "07 de Novembro de 2026",
+    "isLatest": false,
+    "summary": "Lançamento oficial da plataforma institucional e jurídica moderna para o escritório Dinalves Silva | João Pedro - Advogados em Três Pontas/MG.",
+    "items": [
+      {
+        "id": "1-1",
+        "type": "novo",
+        "title": "Arquitetura Base & Landing Page Institucional",
+        "description": "Desenvolvimento completo com Tailwind CSS, layout 100% responsivo e identidade visual nobre em tons Navy (#0f172a, #1b2a47) e Gold/Âmbar (#dfba73, #c5a059).",
+        "previewImage": {
+          "src": "https://images.unsplash.com/photo-1460925895917-afdab827c52f?q=80&w=800&auto=format&fit=crop",
+          "alt": "Interface responsiva e métricas",
+          "caption": "Layout moderno com nota 4.9 no Google Maps e tipografia clássica"
+        }
+      },
+      {
+        "id": "1-2",
+        "type": "novo",
+        "title": "Roteamento Inteligente de WhatsApp Multicanal",
+        "description": "Canal primário de atendimento no número oficial (35) 99971-6002 e rota direta para o Dr. João Pedro (35) 9875-2270 com formatação automática dos dados coletados no formulário."
+      },
+      {
+        "id": "1-3",
+        "type": "novo",
+        "title": "5 Cards Didáticos de Especialidades Forenses",
+        "description": "Apresentação clara e didática para Direito Trabalhista Empresarial (Defesa do Empregador), Direito Cível, Família & Sucessões, Acidentes de Trânsito e Previdenciário/INSS com links de acionamento imediato.",
+        "previewImage": {
+          "src": "https://images.unsplash.com/photo-1589829545856-d10d557cf95f?q=80&w=800&auto=format&fit=crop",
+          "alt": "Especialidades jurídicas didáticas",
+          "caption": "Linguagem acessível para orientar o cliente em momentos decisivos"
+        }
+      },
+      {
+        "id": "1-4",
+        "type": "melhoria",
+        "title": "Conformidade Ética com o Provimento nº 205/2021 do CFOAB",
+        "description": "Estruturação com finalidade estritamente institucional e informativa, sem mercantilização da advocacia ou promessa indevida de resultados."
+      },
+      {
+        "id": "1-5",
+        "type": "correcao",
+        "title": "Padronização Nominal e Inscrição OAB",
+        "description": "Ajuste ortográfico da titularidade do Dr. João Pedro da Silva Brisida e retificação de sua inscrição profissional para OAB/MG 238.897 em todos os pontos da aplicação."
+      }
+    ]
+  },
+  {
+    "version": "v0.9.5-beta",
+    "title": "Homologação Pré-Lançamento & QA",
+    "date": "02 de Novembro de 2026",
+    "isLatest": false,
+    "summary": "Sessão de testes de carga, validação de campos do formulário e responsividade em múltiplos navegadores.",
+    "items": [
+      {
+        "id": "095-1",
+        "type": "melhoria",
+        "title": "Otimização de Assets e Fontes Google Web",
+        "description": "Pré-conexão DNS aos servidores do Google Fonts para Cinzel, Playfair Display e Inter."
+      },
+      {
+        "id": "095-2",
+        "type": "correcao",
+        "title": "Ajuste de Responsividade no Iframe do Google Maps",
+        "description": "Resolução de transbordamento horizontal em telas de smartphones compactos."
+      },
+      {
+        "id": "095-3",
+        "type": "correcao",
+        "title": "Codificação de Caracteres Especiais na URL do WhatsApp",
+        "description": "Implementação de encodeURIComponent seguro para preservar mensagens com acentos e quebras de linha."
+      }
+    ]
+  }
+]

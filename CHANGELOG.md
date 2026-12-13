@@ -6,6 +6,27 @@ O formato baseia-se em [Keep a Changelog](https://keepachangelog.com/pt-BR/1.0.0
 
 ---
 
+## [1.1.0] - 2026-12-13
+
+### Auditoria Técnica, Performance, SEO, Acessibilidade & LGPD
+
+### Adicionado
+- **Política de Privacidade (LGPD)**: Criação de `privacidade.html` vinculada ao checkbox do formulário de contato e ao rodapé.
+- **SEO & Compartilhamento**: Criação de `favicon.svg`, `og-image.svg`, `robots.txt`, `sitemap.xml`, meta tags Open Graph/Twitter Cards e dados estruturados JSON-LD (`LegalService`).
+- **Pipeline de Produção (Fase 2 & 3)**: Adição de `package.json`, `tailwind.config.js`, `src/input.css`, `scripts/build.mjs`, `.gitignore` e workflow `.github/workflows/deploy-pages.yml` para compilar o Tailwind CSS minificado e publicar exclusivamente os artefatos de `dist/` no GitHub Pages.
+- **Fonte Única de Dados do Changelog**: Unificação em `changelog/src/data/changelog.json` consumida pelo app React e publicada em `dist/changelog-data.json`.
+
+### Melhorado
+- **Performance do Changelog**: Remoção completa de React UMD e `@babel/standalone` (~2.8 MB) de `changelog.html`, substituídos por Vanilla JS leve com proteção contra XSS (`escapeHtml`).
+- **Acessibilidade (WCAG 2.1 AA)**: Adição de `<main>`, link de salto para conteúdo, correção da hierarquia de headings, `for` em todos os `<label>`, `aria-expanded`/`aria-controls` no FAQ e menu mobile (com fechamento pela tecla `Escape`).
+- **Segurança**: Inclusão de `rel="noopener noreferrer"` em todos os links externos do rodapé, `noopener,noreferrer` no `window.open()` e `.trim()` nos campos do formulário.
+
+### Corrigido
+- **Alinhamento Trabalhista Empresarial**: Atualização dos cards dos advogados titulares para refletir atuação exclusiva para empregadores.
+- **Subprojeto `changelog/`**: Remoção da classe inexistente `animate-in fade-in-50`, remoção da propriedade morta `bannerImage` e ajuste do link de retorno para `/`.
+
+---
+
 ## [1.0.0] - 2026-11-07
 
 ### Lançamento e Adequação de Modelo Oficial - Engenharia Web PereiraLabs

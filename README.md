@@ -28,21 +28,24 @@ O projeto une a tradição de mais de 5 décadas de prática forense à precisã
 ```text
 dinalves-joaopedro-advogados/
 │
-├── index.html         # Landing Page institucional responsiva (Tailwind CSS)
-├── changelog.html     # Changelog Interativo estilo Linear / Product Hunt (React + Shadcn UI)
-├── CHANGELOG.md       # Histórico de lançamentos e versões no padrão Keep a Changelog
-├── README.md          # Apresentação do projeto e documentação
-│
-└── changelog/         # Código-fonte React + Vite + Tailwind + Shadcn UI do componente
-    ├── src/
-    │   ├── components/
-    │   │   ├── ChangelogTimeline.tsx  # Timeline vertical interativa
-    │   │   └── ui/                    # Primitivas de UI (Badge, Button)
-    │   ├── data/changelogData.ts      # Dados das versões e novidades
-    │   ├── types/changelog.ts         # Tipagem TypeScript
-    │   └── App.tsx                    # Aplicação de demonstração
-    ├── package.json
-    └── vite.config.ts
+├── index.html                  # Landing Page institucional responsiva
+├── changelog.html              # Changelog Interativo leve (Vanilla JS + Tailwind)
+├── privacidade.html            # Política de Privacidade e LGPD
+├── favicon.svg                 # Favicon vetorial oficial
+├── og-image.svg                # Imagem de preview Open Graph (WhatsApp/Instagram)
+├── robots.txt                  # Diretrizes de rastreamento para buscadores
+├── sitemap.xml                 # Mapa do site para SEO
+├── CNAME                       # Domínio personalizado (www.dinalvesadvogados.com.br)
+├── CHANGELOG.md                # Histórico de lançamentos (v1.1.0)
+├── README.md                   # Apresentação do projeto e documentação
+├── package.json                # Build de produção Tailwind CSS
+├── tailwind.config.js          # Configuração de tema Navy & Gold
+├── src/input.css               # Entrada Tailwind CSS
+├── scripts/build.mjs           # Gerador do diretório limpo dist/
+├── .github/workflows/
+│   └── deploy-pages.yml        # Pipeline CI/CD para GitHub Pages (apenas dist/)
+└── changelog/                  # Versão componentizada React + Vite + TypeScript
+    └── src/data/changelog.json # Fonte única de dados das releases
 ```
 
 ---
@@ -83,6 +86,13 @@ npx serve .
 ```
 Acesse: `http://localhost:8000`
 
+### 3. Build de Produção (Tailwind CSS Compilado)
+```bash
+npm install
+npm run build
+```
+O build gera o diretório `dist/` contendo apenas os arquivos de produção com CSS compilado e minificado (`dist/assets/styles.css`), sem expor código-fonte ou scripts de desenvolvimento. No GitHub, ative **Settings > Pages > Source: GitHub Actions** para deploy automático a cada push na `main`.
+
 ---
 
 ## 🌐 Hospedagem & Domínio Oficial
@@ -100,4 +110,4 @@ Acesse: `http://localhost:8000`
 
 **Desenvolvido por:**  
 *PereiraLabs - Divisão de Tecnologia e IA* | *Louzada & Pereira - Soluções Digitais*  
-Versão de Lançamento: [`v1.0.0`](./changelog.html)
+Versão Atual: [`v1.1.0`](./changelog.html)

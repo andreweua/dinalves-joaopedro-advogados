@@ -1,0 +1,13 @@
+{
+  "name": "dinalves-joaopedro-advogados",
+  "private": true,
+  "version": "1.1.0",
+  "description": "Landing page institucional e changelog interativo para Dinalves Silva | João Pedro - Advogados",
+  "type": "module",
+  "scripts": {
+    "build": "node scripts/build.mjs"
+  },
+  "devDependencies": {
+    "tailwindcss": "^3.4.14"
+  }
+}

@@ -1,0 +1,8 @@
+User-agent: *
+Allow: /
+
+Disallow: /changelog/
+Disallow: /CONFIGURACAO_DOMINIO.md
+Disallow: /README.md
+
+Sitemap: https://www.dinalvesadvogados.com.br/sitemap.xml

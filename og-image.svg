@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#090d1a"/>
+      <stop offset="55%" stop-color="#0f172a"/>
+      <stop offset="100%" stop-color="#1b2a47"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#edd59e"/>
+      <stop offset="50%" stop-color="#dfba73"/>
+      <stop offset="100%" stop-color="#c5a059"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#bg)"/>
+  <rect x="36" y="36" width="1128" height="558" rx="20" fill="none" stroke="url(#gold)" stroke-width="2" stroke-opacity="0.45"/>
+  <text x="90" y="135" fill="#dfba73" font-family="Georgia, serif" font-size="22" letter-spacing="5" font-weight="bold">ADVOCACIA &amp; CONSULTORIA JURÍDICA • TRÊS PONTAS / MG</text>
+  <text x="90" y="255" fill="#ffffff" font-family="Georgia, serif" font-size="60" font-weight="bold">DINALVES SILVA</text>
+  <text x="90" y="330" fill="url(#gold)" font-family="Georgia, serif" font-size="56" font-weight="bold">| JOÃO PEDRO</text>
+  <line x1="90" y1="368" x2="420" y2="368" stroke="url(#gold)" stroke-width="3"/>
+  <text x="90" y="425" fill="#cbd5e1" font-family="Arial, sans-serif" font-size="26">Mais de 5 décadas de tradição combinadas à precisão jurídica contemporânea.</text>
+  <text x="90" y="485" fill="#94a3b8" font-family="Arial, sans-serif" font-size="20">Dr. Dinalves Silva (OAB/MG 30.961) • Dr. João Pedro da Silva Brisida (OAB/MG 238.897)</text>
+  <text x="90" y="545" fill="#dfba73" font-family="Arial, sans-serif" font-size="22" font-weight="bold">www.dinalvesadvogados.com.br</text>
+</svg>

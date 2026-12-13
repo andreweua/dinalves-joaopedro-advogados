@@ -1,0 +1,9 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+.gold-gradient-text {
+  background: linear-gradient(135deg, #dfba73 0%, #c5a059 50%, #9a7837 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
