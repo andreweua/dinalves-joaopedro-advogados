@@ -32,7 +32,7 @@ for (const file of htmlFiles) {
 }
 
 // 4. Copia apenas os arquivos estáticos públicos necessários para produção
-const publicAssets = ['favicon.svg', 'og-image.svg', 'robots.txt', 'sitemap.xml', 'CNAME'];
+const publicAssets = ['favicon.svg', 'og-image.jpg', 'og-image.svg', 'robots.txt', 'sitemap.xml', 'CNAME'];
 for (const asset of publicAssets) {
   const srcPath = join(ROOT, asset);
   if (existsSync(srcPath)) {
